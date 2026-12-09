@@ -13,15 +13,16 @@ cat /etc/os-release
 
 **Command breakdown:**
 
-| `cat` | Display the content of the file.|
-|`/etc` | Linux system directory containing configuration files.|
-| `/etc/os-release` | File that contains OS identification information.|
-|`cat /etc/os-release`| It reads and displays the OS identification file, allowing us to identify which Linux distribution and version are installed.
+| Command | Meaning |
+
+| `cat` | Display the content of the file. |
+| `/etc` | Linux system directory containing configuration files. |
+| `/etc/os-release` | File that contains OS identification information. |
+| `cat /etc/os-release` | It reads and displays the OS identification file, allowing us to identify which Linux distribution and version are installed. |
+
 
 Knowing the distribution and version helps you determine the correct commands, package manager, security updates and software compatibility.
 
 Screenshot – Command Execution
 ![Screenshot](screenshots/01-os-release.png)
-
-
 
