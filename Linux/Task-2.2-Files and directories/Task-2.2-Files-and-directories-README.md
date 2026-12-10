@@ -83,7 +83,7 @@ This is useful for quickly returning to a known personal working location, regar
 
 **Screenshot – Command Execution**
 
-![Screenshot](screenshots/screenshots/04-cd ~.png)
+![Screenshot](screenshots/04-cd-home.png)
 
 ---
 
@@ -102,7 +102,7 @@ cd -
 Administrators use this shortcut when moving between two directories during troubleshooting or maintenance.
 
 **Screenshot – Command Execution**
-![Screenshot](screenshots/screenshots/05-cd -.png)
+![Screenshot](screenshots/05-cd-previous.png)
 
 ---
 
@@ -127,7 +127,7 @@ A structured directory layout helps administrators keep documents, logs, and bac
 
 **Screenshot – Command Execution**
 
-![Screenshot](screenshots/screenshots/06-mkdir -p.png)
+![Screenshot](screenshots/06-mkdir-p.png)
 
 
 ---
@@ -149,7 +149,7 @@ Administrators use `touch` to create files quickly, including placeholder files 
 
 **Screenshot – Command Execution**
 
-![Screenshot](screenshots/screenshots/07-touch.png)
+![Screenshot](screenshots/07-touch.png)
 
 ---
 
@@ -170,7 +170,7 @@ Administrators use recursive listings to inspect directory structures and confir
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](screenshots/08-ls-R.png)
+![Screenshot](screenshots/08-ls-R.png)
 
 ---
 
@@ -193,7 +193,7 @@ Administrators use file copying to create backup copies before making changes to
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](screenshots/09-cp.png)
+![Screenshot](screenshots/09-cp.png)
 ---
 
 ```bash
@@ -213,7 +213,7 @@ Administrators use `mv` to rename files and move files between directories when 
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](screenshots/10-mv.png)
+![Screenshot](screenshots/10-mv.png)
 
 ---
 
@@ -235,7 +235,7 @@ Administrators use recursive copying when duplicating directory structures or cr
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](screenshots/11-cp -r.png)
+![Screenshot](screenshots/11-cp-r.png)
 
 ---
 
@@ -256,7 +256,7 @@ Administrators use `rm` to remove files that are no longer required. The target 
 **Screenshot – Command Execution**
 
 
-![Screenshot](![Screenshot](screenshots/12-rm ~.png)
+![Screenshot](screenshots/12-rm-c-txt.png)
 
 ---
 
@@ -277,7 +277,7 @@ Administrators use recursive removal when deleting directories that are no longe
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](screenshots/13-rm -r ~.png)
+![Screenshot](screenshots/13-rm-r-docs-copy.png)
 
 ---
 
@@ -299,7 +299,7 @@ echo "line one" > ~/lab/docs/a.txt
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](screenshots/14-echo.png)
+![Screenshot](screenshots/14-echo.png)
 
 ---
 
@@ -319,7 +319,7 @@ echo "line two" >> ~/lab/docs/a.txt
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](screenshots/14-echo.png)
+![Screenshot](screenshots/14-echo.png)
 
 ---
 
@@ -339,7 +339,7 @@ Administrators use `cat` to quickly inspect small configuration files, text file
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](screenshots/15-cat-head-tail.png)
+![Screenshot](screenshots/15-cat-head-tail.png)
 
 ---
 
@@ -360,7 +360,7 @@ Administrators use `head` to inspect the beginning of large files, such as logs 
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](screenshots/15-cat-head-tail.png)
+![Screenshot](screenshots/15-cat-head-tail.png)
 
 ---
 
@@ -381,7 +381,7 @@ Administrators use `tail` to inspect the latest entries in log files. The `-f` o
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](screenshots/15-cat-head-tail.png)
+![Screenshot](screenshots/15-cat-head-tail.png)
 
 ---
 
@@ -402,7 +402,7 @@ Administrators use line counts to estimate the size of text files and logs or to
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](screenshots/16-wc -l.png)
+![Screenshot](screenshots/16-wc-l.png)
 
 ---
 
@@ -424,7 +424,7 @@ nano ~/lab/docs/a.txt
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](screenshots/17-nano.png)
+![Screenshot](screenshots/17-nano.png)
 
 ---
 
@@ -478,5 +478,5 @@ Administrators use `less` to inspect large system and application log files effi
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](screenshots/18-less.png)
+![Screenshot](screenshots/18-less.png)
 ---
