@@ -23,6 +23,7 @@ Knowing your current location helps prevent mistakes when creating, modifying, m
 **Screenshot – Command Execution**
 
 ![Screenshot](screenshots/01-pwd.png)
+
 ---
 
 ```bash
@@ -82,7 +83,7 @@ This is useful for quickly returning to a known personal working location, regar
 
 **Screenshot – Command Execution**
 
-![Screenshot](screenshots/04-cd ~.png)
+![Screenshot](screenshots/screenshots/04-cd ~.png)
 
 ---
 
@@ -101,7 +102,7 @@ cd -
 Administrators use this shortcut when moving between two directories during troubleshooting or maintenance.
 
 **Screenshot – Command Execution**
-![Screenshot](screenshots/05-cd -.png)
+![Screenshot](screenshots/screenshots/05-cd -.png)
 
 ---
 
@@ -126,7 +127,7 @@ A structured directory layout helps administrators keep documents, logs, and bac
 
 **Screenshot – Command Execution**
 
-![Screenshot](screenshots/06-mkdir -p.png)
+![Screenshot](screenshots/screenshots/06-mkdir -p.png)
 
 
 ---
@@ -148,7 +149,7 @@ Administrators use `touch` to create files quickly, including placeholder files 
 
 **Screenshot – Command Execution**
 
-![Screenshot](screenshots/07-touch.png)
+![Screenshot](screenshots/screenshots/07-touch.png)
 
 ---
 
@@ -234,7 +235,7 @@ Administrators use recursive copying when duplicating directory structures or cr
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](11-cp -r.png)
+![Screenshot](![Screenshot](screenshots/11-cp -r.png)
 
 ---
 
@@ -255,7 +256,7 @@ Administrators use `rm` to remove files that are no longer required. The target 
 **Screenshot – Command Execution**
 
 
-![Screenshot](![Screenshot](12-rm ~.png)
+![Screenshot](![Screenshot](screenshots/12-rm ~.png)
 
 ---
 
@@ -276,7 +277,7 @@ Administrators use recursive removal when deleting directories that are no longe
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](13-rm -r ~.png)
+![Screenshot](![Screenshot](screenshots/13-rm -r ~.png)
 
 ---
 
@@ -298,7 +299,7 @@ echo "line one" > ~/lab/docs/a.txt
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](14-echo.png)
+![Screenshot](![Screenshot](screenshots/14-echo.png)
 
 ---
 
@@ -318,7 +319,7 @@ echo "line two" >> ~/lab/docs/a.txt
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](14-echo.png)
+![Screenshot](![Screenshot](screenshots/14-echo.png)
 
 ---
 
@@ -338,7 +339,7 @@ Administrators use `cat` to quickly inspect small configuration files, text file
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](15-cat-head-tail.png)
+![Screenshot](![Screenshot](screenshots/15-cat-head-tail.png)
 
 ---
 
@@ -359,7 +360,7 @@ Administrators use `head` to inspect the beginning of large files, such as logs 
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](15-cat-head-tail.png)
+![Screenshot](![Screenshot](screenshots/15-cat-head-tail.png)
 
 ---
 
@@ -380,7 +381,7 @@ Administrators use `tail` to inspect the latest entries in log files. The `-f` o
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](15-cat-head-tail.png)
+![Screenshot](![Screenshot](screenshots/15-cat-head-tail.png)
 
 ---
 
@@ -401,7 +402,7 @@ Administrators use line counts to estimate the size of text files and logs or to
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](16-wc -l.png)
+![Screenshot](![Screenshot](screenshots/16-wc -l.png)
 
 ---
 
@@ -423,7 +424,7 @@ nano ~/lab/docs/a.txt
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](17-nano.png)
+![Screenshot](![Screenshot](screenshots/17-nano.png)
 
 ---
 
@@ -448,7 +449,6 @@ vi ~/lab/docs/a.txt
 
 System administrators use terminal editors to modify configuration files directly on Linux servers, including servers accessed remotely through SSH.
 
-**Screenshot – Command Execution**
 
 ---
 
@@ -478,5 +478,5 @@ Administrators use `less` to inspect large system and application log files effi
 
 **Screenshot – Command Execution**
 
-![Screenshot](![Screenshot](18-less.png)
+![Screenshot](![Screenshot](screenshots/18-less.png)
 ---
